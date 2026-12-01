@@ -2,7 +2,7 @@ ARG  MYSQL_VERSION=8.4.4
 FROM mysql:${MYSQL_VERSION}
 
 LABEL maintainerName="Lars B. Rollik" \
-      maintainerEmail="L.B.Rollik@protonmail.com"
+      maintainerEmail="code@rollik.me"
 
 RUN \
     mkdir /mysql_keys && \
